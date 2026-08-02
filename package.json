@@ -1,0 +1,24 @@
+{
+  "name": "contentguardian",
+  "version": "1.0.0",
+  "description": "A bot for Discord to check files and links through VirusTotal",
+  "license": "MIT",
+  "author": "Byte-ByByte",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.4",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
